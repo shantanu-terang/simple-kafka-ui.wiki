@@ -5,7 +5,7 @@
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](http://unlicense.org/)
 [![Docker Pulls](https://img.shields.io/docker/pulls/shantanuterang/simple-kafka-ui)](https://hub.docker.com/r/shantanuterang/simple-kafka-ui)
 [![GitHub stars](https://img.shields.io/github/stars/shantanu-terang/simple-kafka-ui?style=social)](https://github.com/shantanu-terang/simple-kafka-ui/stargazers)
-[![Version](https://img.shields.io/badge/version-v2.0-brightgreen.svg)](https://github.com/shantanu-terang/simple-kafka-ui/tree/v2)
+[![Version](https://img.shields.io/badge/version-v2.0-brightgreen.svg)](https://github.com/shantanu-terang/simple-kafka-ui/tree/main)
 
 **Welcome to the comprehensive documentation for Simple Kafka UI**
 
@@ -59,7 +59,7 @@
 **Follow this path**: [🐳 Docker Deployment](06_Docker_Deployment) → [🔧 Configuration](04_Configuration) → [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ)
 
 ### Planning to Contribute?
-**Get started**: [🛠️ Development & Contribution](07_Development_and_Contribution) → [📡 API Reference](08_API_Reference) → [🗓️ Roadmap](10-Roadmap)
+**Get started**: [🛠️ Development & Contribution](07_Development_and_Contribution) → [📡 API Reference](08_API_Reference) → [🗓️ Roadmap](10_Roadmap)
 
 ### Having Issues?
 **Get help**: [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ) → [📜 License & Support](11_License_and_Support)
@@ -102,7 +102,7 @@ open http://localhost:3000
 
 **That's it!** 🎉 You now have a complete Kafka environment with Simple Kafka UI.
 
-👉 **Need more options?** Check out [🚀 Quick Start](03-Quick-Start) for alternative setup methods.
+👉 **Need more options?** Check out [🚀 Quick Start](03_Quick_Start) for alternative setup methods.
 
 ---
 
@@ -113,19 +113,19 @@ open http://localhost:3000
 <td width="50%" valign="top">
 
 ### 📱 Most Viewed Pages
-1. [🚀 Quick Start](03-Quick-Start)
-2. [📚 Usage Guide](05-Usage-Guide)
-3. [🔧 Configuration](04-Configuration)
+1. [🚀 Quick Start](03_Quick_Start)
+2. [📚 Usage Guide](05_Usage_Guide)
+3. [🔧 Configuration](04_Configuration)
 4. [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ)
-5. [🐳 Docker Deployment](06-Docker-Deployment)
+5. [🐳 Docker Deployment](06_Docker_Deployment)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔥 Hot Topics
-- [Real-time Message Streaming](05-Usage-Guide#real-time-streaming)
-- [Connecting to Confluent Cloud](04-Configuration#confluent-cloud)
-- [Multi-environment Setup](06-Docker-Deployment#deployment-strategies)
+- [Real-time Message Streaming](05_Usage_Guide#real-time-streaming)
+- [Connecting to Confluent Cloud](04_Configuration#confluent-cloud)
+- [Multi-environment Setup](06_Docker_Deployment#deployment-strategies)
 - [Contributing Code](07_Development_and_Contribution#development-workflow)
 - [API Integration](08_API_Reference#rest-api-endpoints)
 
@@ -160,7 +160,7 @@ open http://localhost:3000
 ### 🎯 Contribute
 - 🍴 **[Fork Repository](https://github.com/shantanu-terang/simple-kafka-ui/fork)** - Create your own copy
 - 🔧 **[Contribution Guide](07_Development_and_Contribution)** - Learn how to contribute
-- 🗓️ **[Roadmap](10-Roadmap)** - See what's planned next
+- 🗓️ **[Roadmap](10_Roadmap)** - See what's planned next
 
 ### ⭐ Show Support
 - ⭐ **Star the repository** on GitHub
@@ -197,7 +197,7 @@ open http://localhost:3000
 - 📈 **Metrics Dashboard** - Cluster health and performance metrics
 - 🌐 **Multi-cluster Support** - Connect to multiple Kafka clusters
 
-👉 **See full roadmap**: [🗓️ Roadmap](10-Roadmap)
+👉 **See full roadmap**: [🗓️ Roadmap](10_Roadmap)
 
 ---
 
