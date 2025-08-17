@@ -20,49 +20,49 @@
 ### 🎯 Getting Started
 | Topic | Description | Link |
 |-------|-------------|------|
-| **Project Overview** | Architecture, design principles, and technology stack | [📋 Project Overview](./01_Project_Overview.md) |
-| **Features** | Complete feature list with detailed descriptions | [✨ Features](02_Features.md) |
-| **Quick Start** | Multiple setup methods to get running in minutes | [🚀 Quick Start](03_Quick_Start.md) |
+| **Project Overview** | Architecture, design principles, and technology stack | [📋 Project Overview](01_Project_Overview) |
+| **Features** | Complete feature list with detailed descriptions | [✨ Features](02_Features) |
+| **Quick Start** | Multiple setup methods to get running in minutes | [🚀 Quick Start](03_Quick_Start) |
 
 ### ⚙️ Configuration & Usage
 | Topic | Description | Link |
 |-------|-------------|------|
-| **Configuration** | Complete configuration guide for all environments | [🔧 Configuration](04_Configuration.md) |
-| **Usage Guide** | Step-by-step usage instructions and workflows | [📚 Usage Guide](05_Usage_Guide.md) |
+| **Configuration** | Complete configuration guide for all environments | [🔧 Configuration](04_Configuration) |
+| **Usage Guide** | Step-by-step usage instructions and workflows | [📚 Usage Guide](05_Usage_Guide) |
 
 ### 🐳 Deployment & Development
 | Topic | Description | Link |
 |-------|-------------|------|
-| **Docker Deployment** | Advanced deployment strategies and best practices | [🐳 Docker Deployment](06_Docker_Deployment.md) |
-| **Development & Contribution** | Development setup and contribution guidelines | [🛠️ Development & Contribution](07_Development_and_Contribution.md) |
+| **Docker Deployment** | Advanced deployment strategies and best practices | [🐳 Docker Deployment](06_Docker_Deployment) |
+| **Development & Contribution** | Development setup and contribution guidelines | [🛠️ Development & Contribution](07_Development_and_Contribution) |
 
 ### 📡 Technical Reference
 | Topic | Description | Link |
 |-------|-------------|------|
-| **API Reference** | Complete REST API and WebSocket documentation | [📡 API Reference](08_API_Reference.md) |
-| **Troubleshooting & FAQ** | Common issues, solutions, and frequently asked questions | [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ.md) |
+| **API Reference** | Complete REST API and WebSocket documentation | [📡 API Reference](08_API_Reference) |
+| **Troubleshooting & FAQ** | Common issues, solutions, and frequently asked questions | [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ) |
 
 ### 🔮 Project Information
 | Topic | Description | Link |
 |-------|-------------|------|
-| **Roadmap** | Future features and development priorities | [🗓️ Roadmap](10_Roadmap.md) |
-| **License & Support** | License details and community support information | [📜 License & Support](11_License_and_Support.md) |
+| **Roadmap** | Future features and development priorities | [🗓️ Roadmap](10_Roadmap) |
+| **License & Support** | License details and community support information | [📜 License & Support](11_License_and_Support) |
 
 ---
 
 ## 🎯 Quick Navigation
 
 ### New to Simple Kafka UI?
-**Start here**: [🚀 Quick Start](03-quick-start.md) → [📚 Usage Guide](05-usage-guide.md) → [🔧 Configuration](04-configuration.md)
+**Start here**: [🚀 Quick Start](03_Quick_Start) → [📚 Usage Guide](05_Usage_Guide) → [🔧 Configuration](04_Configuration)
 
 ### Want to Deploy?
-**Follow this path**: [🐳 Docker Deployment](06-docker-deployment.md) → [🔧 Configuration](04-configuration.md) → [🔍 Troubleshooting & FAQ](09-troubleshooting-faq.md)
+**Follow this path**: [🐳 Docker Deployment](06_Docker_Deployment) → [🔧 Configuration](04_Configuration) → [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ)
 
 ### Planning to Contribute?
-**Get started**: [🛠️ Development & Contribution](07-development-contribution.md) → [📡 API Reference](08-api-reference.md) → [🗓️ Roadmap](10-roadmap.md)
+**Get started**: [🛠️ Development & Contribution](07_Development_and_Contribution) → [📡 API Reference](08_API_Reference) → [🗓️ Roadmap](10-Roadmap)
 
 ### Having Issues?
-**Get help**: [🔍 Troubleshooting & FAQ](09-troubleshooting-faq.md) → [📜 License & Support](11-license-support.md)
+**Get help**: [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ) → [📜 License & Support](11_License_and_Support)
 
 ---
 
@@ -102,7 +102,7 @@ open http://localhost:3000
 
 **That's it!** 🎉 You now have a complete Kafka environment with Simple Kafka UI.
 
-👉 **Need more options?** Check out [🚀 Quick Start](03-quick-start.md) for alternative setup methods.
+👉 **Need more options?** Check out [🚀 Quick Start](03-Quick-Start) for alternative setup methods.
 
 ---
 
@@ -113,21 +113,21 @@ open http://localhost:3000
 <td width="50%" valign="top">
 
 ### 📱 Most Viewed Pages
-1. [🚀 Quick Start](03-quick-start.md)
-2. [📚 Usage Guide](05-usage-guide.md)
-3. [🔧 Configuration](04-configuration.md)
-4. [🔍 Troubleshooting & FAQ](09-troubleshooting-faq.md)
-5. [🐳 Docker Deployment](06-docker-deployment.md)
+1. [🚀 Quick Start](03-Quick-Start)
+2. [📚 Usage Guide](05-Usage-Guide)
+3. [🔧 Configuration](04-Configuration)
+4. [🔍 Troubleshooting & FAQ](09_Troubleshooting_and_FAQ)
+5. [🐳 Docker Deployment](06-Docker-Deployment)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔥 Hot Topics
-- [Real-time Message Streaming](05-usage-guide.md#real-time-streaming)
-- [Connecting to Confluent Cloud](04-configuration.md#confluent-cloud)
-- [Multi-environment Setup](06-docker-deployment.md#deployment-strategies)
-- [Contributing Code](07-development-contribution.md#development-workflow)
-- [API Integration](08-api-reference.md#rest-api-endpoints)
+- [Real-time Message Streaming](05-Usage-Guide#real-time-streaming)
+- [Connecting to Confluent Cloud](04-Configuration#confluent-cloud)
+- [Multi-environment Setup](06-Docker-Deployment#deployment-strategies)
+- [Contributing Code](07_Development_and_Contribution#development-workflow)
+- [API Integration](08_API_Reference#rest-api-endpoints)
 
 </td>
 </tr>
@@ -159,8 +159,8 @@ open http://localhost:3000
 
 ### 🎯 Contribute
 - 🍴 **[Fork Repository](https://github.com/shantanu-terang/simple-kafka-ui/fork)** - Create your own copy
-- 🔧 **[Contribution Guide](07-development-contribution.md)** - Learn how to contribute
-- 🗓️ **[Roadmap](10-roadmap.md)** - See what's planned next
+- 🔧 **[Contribution Guide](07_Development_and_Contribution)** - Learn how to contribute
+- 🗓️ **[Roadmap](10-Roadmap)** - See what's planned next
 
 ### ⭐ Show Support
 - ⭐ **Star the repository** on GitHub
@@ -197,13 +197,13 @@ open http://localhost:3000
 - 📈 **Metrics Dashboard** - Cluster health and performance metrics
 - 🌐 **Multi-cluster Support** - Connect to multiple Kafka clusters
 
-👉 **See full roadmap**: [🗓️ Roadmap](10-roadmap.md)
+👉 **See full roadmap**: [🗓️ Roadmap](10-Roadmap)
 
 ---
 
 ## 📜 License
 
-Simple Kafka UI is released into the **public domain** under [The Unlicense](11-license-support.md). 
+Simple Kafka UI is released into the **public domain** under [The Unlicense](11_License_and_Support). 
 
 **Use it freely** - copy, modify, publish, distribute, sell, or use commercially without any restrictions.
 
