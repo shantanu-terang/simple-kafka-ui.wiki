@@ -20,7 +20,7 @@
 ### 🎯 Getting Started
 | Topic | Description | Link |
 |-------|-------------|------|
-| **Project Overview** | Architecture, design principles, and technology stack | [📋 Project Overview](01_Project_Overview.md) |
+| **Project Overview** | Architecture, design principles, and technology stack | [📋 Project Overview](./01_Project_Overview.md) |
 | **Features** | Complete feature list with detailed descriptions | [✨ Features](02_Features.md) |
 | **Quick Start** | Multiple setup methods to get running in minutes | [🚀 Quick Start](03_Quick_Start.md) |
 
