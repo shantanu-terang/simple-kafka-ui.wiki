@@ -140,7 +140,7 @@ A: The UI uses pagination to handle large datasets efficiently. Default page siz
 ### Development
 
 **Q: How do I add new features?**
-A: See the [Development & Contribution guide](07-development-contribution.md) for detailed instructions on setting up a development environment and contributing.
+A: See the [Development & Contribution guide](07_Development_and_Contribution) for detailed instructions on setting up a development environment and contributing.
 
 **Q: Can I customize the UI theme?**
 A: The UI supports light/dark themes. Custom themes can be added by modifying the CSS variables in the frontend code.

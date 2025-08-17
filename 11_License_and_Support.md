@@ -40,7 +40,7 @@ We chose The Unlicense to:
 #### Before Asking for Help
 1. **Check the Documentation**: Review this wiki for existing solutions
 2. **Search Issues**: Look for similar problems in GitHub Issues
-3. **Try Troubleshooting**: Follow the [Troubleshooting Guide](09-troubleshooting-faq.md)
+3. **Try Troubleshooting**: Follow the [Troubleshooting Guide](09_Troubleshooting_and_FAQ)
 4. **Check Discussions**: Browse GitHub Discussions for similar questions
 
 #### How to Ask for Help
