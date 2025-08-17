@@ -82,6 +82,6 @@ Once running, you should see:
 
 ## Next Steps
 
-- [Configure your Kafka connection](04-Configuration)
-- [Learn about available features](02-Features)
-- [Follow the usage guide](05-Usage-Guide)
+- [Configure your Kafka connection](04_Configuration)
+- [Learn about available features](02_Features)
+- [Follow the usage guide](05_Usage_Guide)
